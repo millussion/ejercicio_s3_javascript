@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ejercicio_s3_javascript</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <button id="btn_dark">Modo oscuro</button>
+</header>
+
+<section>
+  <h2>Tareas</h2>
+
+  <div class="input-row">
+    <input id="inp_tarea" type="text" placeholder="Nueva tarea">
+    <button id="btn_enviar">Agregar</button>
+  </div>
+
+  <div class="stats">
+    <div class="stat-pill">Total: <span id="cantidad">0</span></div>
+    <div class="stat-pill">Completadas: <span id="cant_completadas">0</span></div>
+    <div class="stat-pill">Pendientes: <span id="cant_pendientes">0</span></div>
+  </div>
+
+  <div class="filters">
+    <button class="active" data-filtro="todas">Todas</button>
+    <button data-filtro="pendientes">Pendientes</button>
+    <button data-filtro="completadas">Completadas</button>
+  </div>
+
+  <ul id="listado"></ul>
+  <p id="empty-msg">No hay tareas para mostrar.</p>
+</section>
+
+
+<script src="index.js"></script>
+
+</body>
+</html>

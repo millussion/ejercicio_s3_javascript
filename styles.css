@@ -1,0 +1,137 @@
+:root {
+  --bg: #f5f5f5;
+  --card: #ffffff;
+  --text: #222;
+  --primary: #4a6cf7;
+  --border: #dcdcdc;
+}
+
+html.dark {
+  --bg: #121212;
+  --card: #1e1e1e;
+  --text: #f5f5f5;
+  --primary: #6c8cff;
+  --border: #444;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--bg);
+  font-family: Arial, sans-serif;
+  color: var(--text);
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+  transition: 0.3s;
+}
+
+section {
+  width: 100%;
+  max-width: 500px;
+  background: var(--card);
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+h1, h2 {
+  margin-bottom: 15px;
+}
+
+.input-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+#inp_tarea {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  background: var(--card);
+  color: var(--text);
+}
+
+#btn_enviar,
+#btn_dark {
+  padding: 10px 15px;
+  border: none;
+  background: var(--primary);
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#btn_dark {
+  margin-bottom: 20px;
+}
+
+#listado {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#listado li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  background: var(--bg);
+}
+
+.texto-tarea {
+  flex: 1;
+}
+
+.completada .texto-tarea {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.btn-editar,
+.btn-eliminar {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 16px;
+  color: var(--text);
+}
+
+.btn-eliminar {
+  color: red;
+}
+
+.filters {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.filters button {
+  padding: 6px 10px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--text);
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.filters button.active {
+  background: var(--primary);
+  color: white;
+}
+
+.stats {
+  margin-bottom: 20px;
+  font-size: 14px;
+}
